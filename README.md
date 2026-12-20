@@ -9,10 +9,10 @@ Python back-end developer from Egypt. I build REST APIs with Flask, full-stack w
 
 ### Tech I use
 
-**Back-end:** Python · Flask · Flask-SocketIO · REST APIs · JWT · SQL · SQLite · PostgreSQL
-**Front-end:** Next.js · React · TypeScript · HTML · CSS · JavaScript
-**AI / ML:** scikit-learn · MediaPipe · OpenCV · TensorFlow
-**Tools:** Git · Supabase · Vercel · Postman
+- **Back-end:** Python · Flask · Flask-SocketIO · REST APIs · JWT · SQL · SQLite · PostgreSQL
+- **Front-end:** Next.js · React · TypeScript · HTML · CSS · JavaScript
+- **AI / ML:** scikit-learn · MediaPipe · OpenCV · TensorFlow
+- **Tools:** Git · Supabase · Vercel · Postman
 
 ### Featured projects
 
